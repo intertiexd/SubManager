@@ -15,6 +15,7 @@ A lightweight, native macOS SwiftUI app (~855 KB binary, zero third-party depend
   - Read-only **Enabled Protocol** indicators (`Hysteria2`, `VLESS`)
   - Protocol switcher (`hysteria2` / `vless`) to edit each entry's **display name** or underlying **Base URI**, or delete entries
 - **Safe Apply:** Automatically creates a `.bak` backup on the server and atomically replaces the Base64 subscription file.
+- **Not planning on Releases**
 
 ## Requirements
 
